@@ -20,7 +20,7 @@ Whether you are migrating a Python pipeline or adding local RAG, SQL, or plottin
 - **[Python-to-Glacier Rosetta Stone](https://github.com/ian-cowley/Glacier.Ecosystem/blob/main/PYTHON_TO_GLACIER.md)** — Side-by-side migrations from NumPy, Pandas, SciPy, PyTorch, OpenCV, BeautifulSoup, and Jupyter
 - **[Package Decision Guide](https://github.com/ian-cowley/Glacier.Ecosystem/blob/main/DECISION_GUIDE.md)** — Flowcharts and comparison tables resolving overlapping packages
 - **[Use-Case Blueprints](https://github.com/ian-cowley/Glacier.Ecosystem/tree/main/use-cases)** — Multi-package GraphRAG, data science, CV, distributed LLM, and telemetry architectures
-- **[4-Track Training & Runnable Labs](https://github.com/ian-cowley/Glacier.Ecosystem/tree/main/training)** — Hands-on curriculum with `.glnb` and `.ipynb` labs
+- **[5-Track Training & Runnable Labs](https://github.com/ian-cowley/Glacier.Ecosystem/tree/main/training)** — Hands-on curriculum with `.glnb` and `.ipynb` labs
 
 ![Glacier Ecosystem Architecture](assets/ecosystem_architecture.jpg)
 
